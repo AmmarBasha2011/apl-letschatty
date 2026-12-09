@@ -1,20 +1,20 @@
 {
-  "name": "letschatty",
-  "package": "letschatty",
-  "version": "1.0.0",
-  "title": "مكتبة letschatty — مكتبة letschatty للغة APL للغة APL",
-  "description": "مكتبة letschatty للغة APL. كلمات عربية للغة APL تلف حزمة letschatty.",
-  "entry": "letschatty_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "letschatty"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "letschatty"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-letschatty"
+ "name": "letschatty",
+ "package": "letschatty",
+ "version": "1.0.0",
+ "title": "مكتبة letschatty للغة APL",
+ "description": "مكتبة letschatty للغة APL. كلمات عربية للغة APL تلف حزمة letschatty.",
+ "entry": "letschatty_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "letschatty"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "letschatty"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-letschatty"
 }
